@@ -1,0 +1,31 @@
+/* Sunset Strikers — page style. The game canvas fills the window while
+   keeping its own 1280x800 shape, on a dark backdrop. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0e14;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw * 0.625));
+  background: #12351f;
+  cursor: pointer;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
